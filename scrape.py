@@ -199,16 +199,35 @@ def fresh(iso, today):
     return 0 <= (today - dd).days <= MAX_STALE_DAYS
 
 
+TH_MONTHS_SHORT = {m: i + 1 for i, m in enumerate(
+    ["ม.ค.", "ก.พ.", "มี.ค.", "เม.ย.", "พ.ค.", "มิ.ย.", "ก.ค.", "ส.ค.", "ก.ย.", "ต.ค.", "พ.ย.", "ธ.ค."])}
+
+
+def iso_from_thai_short(s):
+    """press '7 ธ.ค. 69' -> '2026-12-07' (2-digit BE year)."""
+    m = re.fullmatch(r"(\d{1,2})\s+(\S+)\s+(\d{2})", s.strip())
+    mo = TH_MONTHS_SHORT.get(m.group(2)) if m else None
+    if not mo:
+        return None
+    try:
+        return datetime(2500 + int(m.group(3)) - 543, mo, int(m.group(1))).strftime("%Y-%m-%d")
+    except ValueError:
+        return None
+
+
 def parse_press(text):
     """Return {app_cat: {date,num4,top3,top2,bottom2}} from the latest table row."""
     out = {}
     for header, cat in PRESS_CATS.items():
         for m in re.finditer(re.escape(header), text):
-            seg = text[m.start(): m.start() + 200]
-            row = re.search(r"(\d{2}/\d{2}/\d{2})\s+(\d{4})\s+(\d{3})\s+(\d{2})\s+(\d{2})", seg)
+            seg = text[m.start(): m.start() + 300]
+            # Old layout: "21/06/26 1234 234 34 56". Since ~2026-10-05:
+            # "7 ธ.ค. 69 4086 086 86 98" (short Thai month, 2-digit BE year).
+            row = re.search(r"(\d{2}/\d{2}/\d{2}|\d{1,2}\s+[\u0E00-\u0E7F.]+\s+\d{2})\s+(\d{4})\s+(\d{3})\s+(\d{2})\s+(\d{2})", seg)
             if row:
+                ds = row.group(1)
                 out[cat] = {
-                    "date": iso_from_ddmmyy(row.group(1)),
+                    "date": iso_from_ddmmyy(ds) if "/" in ds else iso_from_thai_short(ds),
                     "num4": row.group(2),
                     "top3": row.group(3),
                     "top2": row.group(4),
@@ -347,7 +366,10 @@ def main():
         history = merge_history(load_existing_history(), draws)
         payload = {
             "generatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-            "draws": draws,
+            # Latest fresh draw per category, not just this run's: a run that
+            # can't reach press (Hetzner gets 403) must not drop the special
+            # draw a GitHub run already published.
+            "draws": {cat: h[0] for cat, h in history.items() if h and fresh(h[0].get("date"), today)},
             "history": history,
         }
         with open("data/hanoi.json", "w", encoding="utf-8") as f:
