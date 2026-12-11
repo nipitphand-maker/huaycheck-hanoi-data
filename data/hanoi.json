@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T08:23:05Z",
+  "generatedAt": "2026-12-11T10:45:59Z",
   "draws": {
     "vn_hanoi": {
       "date": "2026-12-10",
@@ -13,11 +13,11 @@
       "verified": true
     },
     "vn_hanoi_special": {
-      "date": "2026-12-10",
-      "num4": "4854",
-      "top3": "854",
-      "top2": "54",
-      "bottom2": "39",
+      "date": "2026-12-11",
+      "num4": "4744",
+      "top3": "744",
+      "top2": "44",
+      "bottom2": "52",
       "sources": [
         "press",
         "ruayy"
@@ -481,6 +481,18 @@
     ],
     "vn_hanoi_special": [
       {
+        "date": "2026-12-11",
+        "num4": "4744",
+        "top3": "744",
+        "top2": "44",
+        "bottom2": "52",
+        "sources": [
+          "press",
+          "ruayy"
+        ],
+        "verified": true
+      },
+      {
         "date": "2026-12-10",
         "num4": "4854",
         "top3": "854",
@@ -942,18 +954,6 @@
         "top3": "065",
         "top2": "65",
         "bottom2": "74",
-        "sources": [
-          "press",
-          "ruayy"
-        ],
-        "verified": true
-      },
-      {
-        "date": "2026-07-29",
-        "num4": "5272",
-        "top3": "272",
-        "top2": "72",
-        "bottom2": "20",
         "sources": [
           "press",
           "ruayy"
