@@ -37,6 +37,8 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main  # latest, not the trigger SHA — a run queued behind another must see its push
 
       - uses: actions/setup-python@v5
         with:
