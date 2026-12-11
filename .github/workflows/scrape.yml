@@ -17,6 +17,12 @@ on:
     - cron: "36 15 * * *"   # 22:36 Thai
     - cron: "6 17 * * *"    # 00:06 Thai (late safety net)
   workflow_dispatch: {}
+  # Hetzner can't reach press.in.th (403) and the schedule above runs hours
+  # late, so the 4-digit Special arrived ~20 h after the draw. Hetzner pushes
+  # .trigger (deploy key) after the draw → this runs within a minute.
+  push:
+    branches: [main]
+    paths: [".trigger"]
 
 permissions:
   contents: write
