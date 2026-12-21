@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-20T20:29:55Z",
+  "generatedAt": "2026-12-21T11:46:02Z",
   "draws": {
     "vn_hanoi": {
-      "date": "2026-12-20",
-      "num4": "7795",
-      "top3": "795",
-      "top2": "95",
-      "bottom2": "02",
+      "date": "2026-12-21",
+      "num4": "3735",
+      "top3": "735",
+      "top2": "35",
+      "bottom2": "32",
       "sources": [
         "press"
       ],
       "verified": true
     },
     "vn_hanoi_special": {
-      "date": "2026-12-20",
-      "num4": "7265",
-      "top3": "265",
-      "top2": "65",
-      "bottom2": "50",
+      "date": "2026-12-21",
+      "num4": "1602",
+      "top3": "602",
+      "top2": "02",
+      "bottom2": "56",
       "sources": [
         "press",
         "ruayy"
@@ -38,6 +38,17 @@
   },
   "history": {
     "vn_hanoi": [
+      {
+        "date": "2026-12-21",
+        "num4": "3735",
+        "top3": "735",
+        "top2": "35",
+        "bottom2": "32",
+        "sources": [
+          "press"
+        ],
+        "verified": true
+      },
       {
         "date": "2026-12-20",
         "num4": "7795",
@@ -466,20 +477,21 @@
           "press"
         ],
         "verified": true
-      },
-      {
-        "date": "2026-08-08",
-        "num4": "4922",
-        "top3": "922",
-        "top2": "22",
-        "bottom2": "27",
-        "sources": [
-          "press"
-        ],
-        "verified": true
       }
     ],
     "vn_hanoi_special": [
+      {
+        "date": "2026-12-21",
+        "num4": "1602",
+        "top3": "602",
+        "top2": "02",
+        "bottom2": "56",
+        "sources": [
+          "press",
+          "ruayy"
+        ],
+        "verified": true
+      },
       {
         "date": "2026-12-20",
         "num4": "7265",
@@ -942,18 +954,6 @@
         "top3": "191",
         "top2": "91",
         "bottom2": "62",
-        "sources": [
-          "press",
-          "ruayy"
-        ],
-        "verified": true
-      },
-      {
-        "date": "2026-08-08",
-        "num4": "6060",
-        "top3": "060",
-        "top2": "60",
-        "bottom2": "13",
         "sources": [
           "press",
           "ruayy"
