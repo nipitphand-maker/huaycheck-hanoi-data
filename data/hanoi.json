@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T11:46:02Z",
+  "generatedAt": "2026-12-21T12:40:40Z",
   "draws": {
     "vn_hanoi": {
       "date": "2026-12-21",
@@ -25,11 +25,11 @@
       "verified": true
     },
     "vn_hanoi_vip": {
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "num4": null,
-      "top3": "490",
-      "top2": "90",
-      "bottom2": "95",
+      "top3": "244",
+      "top2": "44",
+      "bottom2": "62",
       "sources": [
         "ruayy"
       ],
@@ -963,6 +963,17 @@
     ],
     "vn_hanoi_vip": [
       {
+        "date": "2026-12-21",
+        "num4": null,
+        "top3": "244",
+        "top2": "44",
+        "bottom2": "62",
+        "sources": [
+          "ruayy"
+        ],
+        "verified": false
+      },
+      {
         "date": "2026-12-20",
         "num4": null,
         "top3": "490",
@@ -1386,17 +1397,6 @@
         "top3": "257",
         "top2": "57",
         "bottom2": "71",
-        "sources": [
-          "ruayy"
-        ],
-        "verified": false
-      },
-      {
-        "date": "2026-11-11",
-        "num4": null,
-        "top3": "373",
-        "top2": "73",
-        "bottom2": "32",
         "sources": [
           "ruayy"
         ],
