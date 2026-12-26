@@ -1,29 +1,6 @@
 {
-  "generatedAt": "2026-12-26T13:31:32Z",
+  "generatedAt": "2026-12-26T17:59:31Z",
   "draws": {
-    "vn_hanoi": {
-      "date": "2026-12-23",
-      "num4": "5622",
-      "top3": "622",
-      "top2": "22",
-      "bottom2": "76",
-      "sources": [
-        "press"
-      ],
-      "verified": true
-    },
-    "vn_hanoi_special": {
-      "date": "2026-12-23",
-      "num4": "0676",
-      "top3": "676",
-      "top2": "76",
-      "bottom2": "27",
-      "sources": [
-        "press",
-        "ruayy"
-      ],
-      "verified": true
-    },
     "vn_hanoi_vip": {
       "date": "2026-12-26",
       "num4": null,
